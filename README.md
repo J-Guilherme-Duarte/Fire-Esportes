@@ -9,40 +9,34 @@ Este repositório contém o trabalho final desenvolvido para a disciplina de **A
 
 O **Fire Esportes** é um e-commerce conceitual de artigos esportivos (futsal, corrida, musculação e suplementação), desenvolvido com foco em estilização e planejamento visual.
 
+> **Visualizar online:** [Acessar Fire Esportes no GitHub Pages](https://j-guilherme-duarte.github.io/Fire-Esportes/)
+
 ## Estrutura do Repositório
 
-O projeto está dividido em duas pastas principais:
+O projeto está organizado na raiz do repositório, pronto para publicação via **GitHub Pages**:
 
 ```text
 Fire-Esportes/
-├── Projeto Autoria Web/                        # Versão principal e entregue do site
-│   ├── CSS/                                    # Folhas de estilo
-│   ├── IMG/                                    # Imagens do projeto
-│   ├── index.html                              # Página principal
-│   ├── Futsal.html                             # Seção de Futsal
-│   ├── Corrida.html                            # Seção de Corrida
-│   ├── Musculação.html                         # Seção de Musculação
-│   ├── Carrinho.html                           # Página do carrinho de compras
-│   ├── Login.html                              # Página de login
-│   ├── conta.html                              # Página da conta do usuário
-│   └── Chuteira Futsal Umbro pro 5 Bump.html   # Página exemplo de produto
-│
-├── pagina-de-produtos/       # Módulos individuais de produtos
-│   ├── css/                  # Folhas de estilo individuais
-│   ├── IMG/                  # Imagens dos produtos
-│   └── *.html                # Páginas detalhadas de cada produto (chuteiras, bolas, creatinas, halteres, etc.)
-│
+├── css/                  # Folhas de estilo (incluindo os estilos das páginas de produto)
+├── img/                  # Imagens do projeto
+├── produtos/             # 27 páginas individuais e detalhadas de cada produto
+├── index.html            # Página principal
+├── Futsal.html           # Seção de Futsal
+├── Corrida.html          # Seção de Corrida
+├── Musculação.html       # Seção de Musculação
+├── Carrinho.html         # Página do carrinho de compras
+├── Login.html            # Página de login
+├── conta.html            # Página da conta do usuário
 └── README.md
 ```
 
-### Detalhes das Pastas
+### Detalhes da Organização
 
-1. **`Projeto Autoria Web` (Versão Principal / Entregue):**
-   Versão final e integrada do site enviada para avaliação, contendo a página inicial (`index.html`), folhas de estilo e a navegação entre as seções gerais, carrinho e conta.
+- **Páginas principais (raiz):** Contém a página inicial (`index.html`), as categorias (`Futsal.html`, `Corrida.html`, `Musculação.html`), além do carrinho, login e conta.
+- **`produtos/`:** Páginas dedicadas e detalhadas para cada produto individualmente (chuteiras, bolas, creatinas, halteres, etc.), totalmente integradas aos cards clicáveis da página inicial (incluindo a seção de promoções) e das categorias.
+- **`css/` e `img/`:** Recursos visuais e folhas de estilo consolidados em pastas únicas, sem duplicatas.
 
-2. **`pagina-de-produtos` (Módulos Individuais):**
-   Páginas dedicadas e detalhadas para cada produto individualmente.
-   > **Nota Técnica:** Por limitações de tempo e escopo durante o desenvolvimento, estas páginas individuais não foram integradas à navegação do site principal (`Projeto Autoria Web`). Elas permanecem no repositório como registro do trabalho de estruturação e design dos componentes individuais.
+> **Nota:** Depois da entrega, reorganizei as pastas e os links na branch `fix/links-produtos` com ajuda do GitHub Copilot para publicar no GitHub Pages, mantendo o HTML e o CSS originais desenvolvidos pela equipe.
 
 ## Tecnologias Utilizadas
 
@@ -63,9 +57,9 @@ Você pode conferir o planejamento visual e os wireframes do projeto diretamente
 git clone https://github.com/J-Guilherme-Duarte/Fire-Esportes.git
 ```
 
-2. Acesse a pasta principal do site:
+2. Acesse a pasta do projeto:
 ```bash
-cd "Fire-Esportes/Projeto Autoria Web"
+cd Fire-Esportes
 ```
 
 3. Abra o arquivo `index.html` diretamente no seu navegador de preferência (ou utilize a extensão **Live Server** no VS Code).
@@ -73,7 +67,7 @@ cd "Fire-Esportes/Projeto Autoria Web"
 ## Equipe
 
 - **Professor:** Irlan Arley Targino Moreira
-- [José Guilherme Duarte da Silva](https://github.com/J-Guilherme-Duarte)
-- [Carlos Eduardo da Silva Costa](https://github.com/Carlos1630)
-- [Vitor Eleotério Gomes Melquiades Silva](https://github.com/V-Eleoterio)
+- José Guilherme Duarte da Silva
+- Carlos Eduardo da Silva Costa
+- Vitor Eleotério Gomes Melquiades Silva
 - Christian Ferreira
